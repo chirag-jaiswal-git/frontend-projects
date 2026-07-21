@@ -1,6 +1,6 @@
 # 🎨 Frontend Projects Collection
 
-A collection of frontend web development projects built using **HTML, CSS, JavaScript, and React.js**. These projects demonstrate responsive UI design, DOM manipulation, API integration, and JavaScript fundamentals.
+A collection of frontend web development projects built using **HTML, CSS, JavaScript**. These projects demonstrate responsive UI design, DOM manipulation, API integration, and JavaScript fundamentals.
 
 ---
 
